@@ -1,0 +1,243 @@
+Time Window,Metric,Value
+14:33-14:43,Burnout Level,LOW
+14:33-14:43,Trend,Stable
+14:33-14:43,Insight,User is in a healthy working condition
+14:33-14:43,Avg Screen Time,0.09 hrs
+14:33-14:43,Avg Typing Speed,60.00
+14:33-14:43,Total Breaks,0
+14:33-14:43,Avg Session Length,5.25 min
+14:33-14:43,Activity Ratio,0.64
+14:33-14:43,Fatigue Score,35.06
+14:33-14:43,Productivity,60.20%
+
+14:43-14:53,Burnout Level,LOW
+14:43-14:53,Trend,Increasing
+14:43-14:53,Insight,User is in a healthy working condition
+14:43-14:53,Avg Screen Time,0.25 hrs
+14:43-14:53,Avg Typing Speed,48.90
+14:43-14:53,Total Breaks,0
+14:43-14:53,Avg Session Length,15.26 min
+14:43-14:53,Activity Ratio,0.77
+14:43-14:53,Fatigue Score,29.73
+14:43-14:53,Productivity,69.85%
+
+14:53-15:03,Burnout Level,LOW
+14:53-15:03,Trend,Stable
+14:53-15:03,Insight,User is in a healthy working condition
+14:53-15:03,Avg Screen Time,0.42 hrs
+14:53-15:03,Avg Typing Speed,49.90
+14:53-15:03,Total Breaks,0
+14:53-15:03,Avg Session Length,25.26 min
+14:53-15:03,Activity Ratio,0.72
+14:53-15:03,Fatigue Score,37.58
+14:53-15:03,Productivity,62.36%
+
+15:11-15:12,Burnout Level,HIGH
+15:11-15:12,Trend,Stable
+15:11-15:12,Insight,User at high risk of burnout
+15:11-15:12,Avg Screen Time,0.01 hrs
+15:11-15:12,Avg Typing Speed,380.00
+15:11-15:12,Total Breaks,0
+15:11-15:12,Avg Session Length,0.75 min
+15:11-15:12,Activity Ratio,0.69
+15:11-15:12,Fatigue Score,68.52
+15:11-15:12,Productivity,41.63%
+
+15:13-15:14,Burnout Level,LOW
+15:13-15:14,Trend,Stable
+15:13-15:14,Insight,User is in a healthy working condition
+15:13-15:14,Avg Screen Time,0.01 hrs
+15:13-15:14,Avg Typing Speed,0.00
+15:13-15:14,Total Breaks,1
+15:13-15:14,Avg Session Length,0.75 min
+15:13-15:14,Activity Ratio,0.50
+15:13-15:14,Fatigue Score,45.69
+15:13-15:14,Productivity,46.45%
+
+09:48-10:28,Burnout Level,LOW
+09:48-10:28,Trend,Stable
+09:48-10:28,Insight,User is in a healthy working condition
+09:48-10:28,Avg Screen Time,0.34 hrs
+09:48-10:28,Avg Typing Speed,30.80
+09:48-10:28,Total Breaks,2
+09:48-10:28,Avg Session Length,20.27 min
+09:48-10:28,Activity Ratio,0.81
+09:48-10:28,Fatigue Score,23.45
+09:48-10:28,Productivity,76.05%
+
+10:44-10:45,Burnout Level,HIGH
+10:44-10:45,Trend,Decreasing
+10:44-10:45,Insight,User at high risk of burnout
+10:44-10:45,Avg Screen Time,0.01 hrs
+10:44-10:45,Avg Typing Speed,256.00
+10:44-10:45,Total Breaks,0
+10:44-10:45,Avg Session Length,0.75 min
+10:44-10:45,Activity Ratio,0.73
+10:44-10:45,Fatigue Score,59.11
+10:44-10:45,Productivity,49.50%
+
+10:45-10:46,Burnout Level,MEDIUM
+10:45-10:46,Trend,Stable
+10:45-10:46,Insight,User showing signs of fatigue
+10:45-10:46,Avg Screen Time,0.03 hrs
+10:45-10:46,Avg Typing Speed,0.00
+10:45-10:46,Total Breaks,0
+10:45-10:46,Avg Session Length,1.75 min
+10:45-10:46,Activity Ratio,0.68
+10:45-10:46,Fatigue Score,37.16
+10:45-10:46,Productivity,60.88%
+
+10:46-10:47,Burnout Level,LOW
+10:46-10:47,Trend,Stable
+10:46-10:47,Insight,User is in a healthy working condition
+10:46-10:47,Avg Screen Time,0.05 hrs
+10:46-10:47,Avg Typing Speed,3.00
+10:46-10:47,Total Breaks,1
+10:46-10:47,Avg Session Length,2.76 min
+10:46-10:47,Activity Ratio,0.00
+10:46-10:47,Fatigue Score,41.11
+10:46-10:47,Productivity,24.45%
+
+10:47-10:48,Burnout Level,MEDIUM
+10:47-10:48,Trend,Decreasing
+10:47-10:48,Insight,User showing signs of fatigue
+10:47-10:48,Avg Screen Time,0.06 hrs
+10:47-10:48,Avg Typing Speed,0.00
+10:47-10:48,Total Breaks,1
+10:47-10:48,Avg Session Length,3.76 min
+10:47-10:48,Activity Ratio,0.17
+10:47-10:48,Fatigue Score,48.05
+10:47-10:48,Productivity,28.67%
+
+10:48-10:49,Burnout Level,LOW
+10:48-10:49,Trend,Stable
+10:48-10:49,Insight,User is in a healthy working condition
+10:48-10:49,Avg Screen Time,0.08 hrs
+10:48-10:49,Avg Typing Speed,0.00
+10:48-10:49,Total Breaks,2
+10:48-10:49,Avg Session Length,4.76 min
+10:48-10:49,Activity Ratio,0.00
+10:48-10:49,Fatigue Score,54.92
+10:48-10:49,Productivity,15.68%
+
+10:49-10:50,Burnout Level,LOW
+10:49-10:50,Trend,Stable
+10:49-10:50,Insight,User is in a healthy working condition
+10:49-10:50,Avg Screen Time,0.10 hrs
+10:49-10:50,Avg Typing Speed,0.00
+10:49-10:50,Total Breaks,4
+10:49-10:50,Avg Session Length,5.76 min
+10:49-10:50,Activity Ratio,0.00
+10:49-10:50,Fatigue Score,53.84
+10:49-10:50,Productivity,16.34%
+
+10:50-10:51,Burnout Level,MEDIUM
+10:50-10:51,Trend,Increasing
+10:50-10:51,Insight,User showing signs of fatigue
+10:50-10:51,Avg Screen Time,0.11 hrs
+10:50-10:51,Avg Typing Speed,0.00
+10:50-10:51,Total Breaks,5
+10:50-10:51,Avg Session Length,6.76 min
+10:50-10:51,Activity Ratio,0.20
+10:50-10:51,Fatigue Score,50.64
+10:50-10:51,Productivity,28.30%
+
+10:54-12:24,Burnout Level,LOW
+10:54-12:24,Trend,Increasing
+10:54-12:24,Insight,User is in a healthy working condition
+10:54-12:24,Avg Screen Time,0.75 hrs
+10:54-12:24,Avg Typing Speed,48.99
+10:54-12:24,Total Breaks,6
+10:54-12:24,Avg Session Length,45.26 min
+10:54-12:24,Activity Ratio,0.59
+10:54-12:24,Fatigue Score,35.23
+10:54-12:24,Productivity,57.69%
+
+17:14-17:24,Burnout Level,LOW
+17:14-17:24,Trend,Stable
+17:14-17:24,Insight,User is in a healthy working condition
+17:14-17:24,Avg Screen Time,0.09 hrs
+17:14-17:24,Avg Typing Speed,12.40
+17:14-17:24,Total Breaks,2
+17:14-17:24,Avg Session Length,5.25 min
+17:14-17:24,Activity Ratio,0.39
+17:14-17:24,Fatigue Score,37.50
+17:14-17:24,Productivity,46.17%
+
+17:46-17:47,Burnout Level,LOW
+17:46-17:47,Trend,Stable
+17:46-17:47,Insight,User is in a healthy working condition
+17:46-17:47,Avg Screen Time,0.01 hrs
+17:46-17:47,Avg Typing Speed,26.00
+17:46-17:47,Total Breaks,0
+17:46-17:47,Avg Session Length,0.75 min
+17:46-17:47,Activity Ratio,1.00
+17:46-17:47,Fatigue Score,14.09
+17:46-17:47,Productivity,91.19%
+
+17:47-21:57,Burnout Level,MEDIUM
+17:47-21:57,Trend,Increasing
+17:47-21:57,Insight,User showing signs of fatigue
+17:47-21:57,Avg Screen Time,2.10 hrs
+17:47-21:57,Avg Typing Speed,1.00
+17:47-21:57,Total Breaks,0
+17:47-21:57,Avg Session Length,125.90 min
+17:47-21:57,Activity Ratio,0.75
+17:47-21:57,Fatigue Score,24.49
+17:47-21:57,Productivity,72.14%
+
+13:30-13:31,Burnout Level,MEDIUM
+13:30-13:31,Trend,Increasing
+13:30-13:31,Insight,User showing signs of fatigue
+13:30-13:31,Avg Screen Time,0.01 hrs
+13:30-13:31,Avg Typing Speed,0.00
+13:30-13:31,Total Breaks,1
+13:30-13:31,Avg Session Length,0.75 min
+13:30-13:31,Activity Ratio,0.23
+13:30-13:31,Fatigue Score,52.39
+13:30-13:31,Productivity,28.86%
+
+13:31-13:32,Burnout Level,LOW
+13:31-13:32,Trend,Stable
+13:31-13:32,Insight,User is in a healthy working condition
+13:31-13:32,Avg Screen Time,0.03 hrs
+13:31-13:32,Avg Typing Speed,15.00
+13:31-13:32,Total Breaks,1
+13:31-13:32,Avg Session Length,1.76 min
+13:31-13:32,Activity Ratio,1.00
+13:31-13:32,Fatigue Score,31.22
+13:31-13:32,Productivity,80.49%
+
+13:32-13:33,Burnout Level,LOW
+13:32-13:33,Trend,Stable
+13:32-13:33,Insight,User is in a healthy working condition
+13:32-13:33,Avg Screen Time,0.05 hrs
+13:32-13:33,Avg Typing Speed,0.00
+13:32-13:33,Total Breaks,1
+13:32-13:33,Avg Session Length,2.77 min
+13:32-13:33,Activity Ratio,0.82
+13:32-13:33,Fatigue Score,23.07
+13:32-13:33,Productivity,76.63%
+
+13:33-13:34,Burnout Level,LOW
+13:33-13:34,Trend,Stable
+13:33-13:34,Insight,User is in a healthy working condition
+13:33-13:34,Avg Screen Time,0.06 hrs
+13:33-13:34,Avg Typing Speed,93.00
+13:33-13:34,Total Breaks,1
+13:33-13:34,Avg Session Length,3.77 min
+13:33-13:34,Activity Ratio,0.39
+13:33-13:34,Fatigue Score,23.27
+13:33-13:34,Productivity,54.76%
+
+13:34-13:35,Burnout Level,MEDIUM
+13:34-13:35,Trend,Increasing
+13:34-13:35,Insight,User showing signs of fatigue
+13:34-13:35,Avg Screen Time,0.08 hrs
+13:34-13:35,Avg Typing Speed,117.00
+13:34-13:35,Total Breaks,1
+13:34-13:35,Avg Session Length,4.77 min
+13:34-13:35,Activity Ratio,0.59
+13:34-13:35,Fatigue Score,39.28
+13:34-13:35,Productivity,54.85%
+
